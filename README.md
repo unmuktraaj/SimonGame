@@ -2,7 +2,7 @@
 
 An interactive browser-based memory game built using HTML, CSS, JavaScript, and jQuery. Test your memory by repeating an increasingly long sequence of colors and sounds!
 
-## 🔗  Live Demo
+## 🔗 Live Demo
 Play the game live here: [Simon Game Live](https://unmuktraaj.github.io/SimonGame/)
 
 ## 🚀 Features
